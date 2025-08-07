@@ -1,0 +1,49 @@
+body {
+    background: rgb(80, 35, 142);
+}
+
+.box {
+    margin-left: 525px;
+    margin-top: 250px;
+    width: 400px;
+
+    text-align: center;
+    background: rgb(80, 46, 155);
+    border-radius: 25px;
+    
+
+}
+
+h1 {
+    color: white;
+
+}
+
+textarea {
+    width: 300px;
+    height: 100px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+
+select {
+    width: 300px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    padding: 5px;
+
+    margin-top: 25px;
+}
+button {
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(8, 19, 245);
+    color: black;
+    font-weight: bold;
+    margin-top: 25px;
+    color: white;
+}
